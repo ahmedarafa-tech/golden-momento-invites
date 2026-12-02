@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دعوة زفاف يوسف ومريم</title>
+<meta property="og:title" content="دعوة زفاف يوسف ومريم">
+<meta property="og:description" content="يسعدنا دعوتكم لحضور حفل زفافنا — Golden Momento">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--wine:#3d0b19;--wine2:#5a1427;--gold:#d9b46a;--gold2:#f3dca4;--ivory:#fbf6ec;--ink:#3a2430;--muted:#7a5f68}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:radial-gradient(120% 80% at 50% 0%,var(--wine2),var(--wine) 60%,#24060f);color:var(--ivory);font:16px/1.6 Tajawal,system-ui,sans-serif;overflow-x:clip;min-height:100%}
+button,input,textarea{font:inherit}
+:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+.gate{position:fixed;inset:0;z-index:20;perspective:1400px;display:flex;cursor:pointer}
+.door{flex:1;height:100%;position:relative;background:var(--wine);transition:transform 2.2s cubic-bezier(.6,.05,.25,1),opacity 2.2s;box-shadow:inset 0 0 80px rgba(0,0,0,.55)}
+.door.l{transform-origin:left center;border-right:1px solid rgba(217,180,106,.5)}
+.door.r{transform-origin:right center;border-left:1px solid rgba(217,180,106,.5)}
+.door svg{position:absolute;inset:0;width:100%;height:100%}
+.door .frame{position:absolute;inset:18px;border:2px solid var(--gold);border-radius:999px 999px 8px 8px/360px 360px 8px 8px;opacity:.75}
+.door .knob{position:absolute;top:50%;width:14px;height:44px;border-radius:8px;background:linear-gradient(var(--gold2),var(--gold) 50%,#9b7a3a)}
+.door.l .knob{left:18px}.door.r .knob{right:18px}
+.gate.open .door.l{transform:rotateY(-105deg)}
+.gate.open .door.r{transform:rotateY(105deg)}
+.gate.gone{display:none}
+.seal{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:2;text-align:center;transition:opacity .6s,transform .6s;pointer-events:none}
+.gate.open .seal{opacity:0;transform:translate(-50%,-50%) scale(1.4)}
+.wax{width:132px;height:132px;margin:auto;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,var(--gold2),var(--gold) 45%,#8c6a2e);box-shadow:0 10px 30px rgba(0,0,0,.5),inset 0 0 0 6px rgba(255,255,255,.15);font:700 40px/1 "Aref Ruqaa",serif;color:var(--wine)}
+.tap{margin-top:18px;font-size:17px;color:var(--gold2);animation:pulse 1.8s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.45}}
+#petals{position:fixed;inset:0;pointer-events:none;z-index:5}
+main{max-width:560px;margin:0 auto;padding:clamp(20px,5vw,44px) 16px 40px}
+.card{background:var(--ivory);color:var(--ink);border-radius:22px;padding:clamp(26px,6vw,46px) clamp(20px,5vw,40px);text-align:center;position:relative;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.card::before{content:"";position:absolute;inset:10px;border:1.5px solid var(--gold);border-radius:16px;pointer-events:none}
+.card::after{content:"";position:absolute;inset:16px;border:.5px solid rgba(217,180,106,.6);border-radius:12px;pointer-events:none}
+.bism{font:400 20px/1.6 Amiri,serif;color:var(--wine2);margin:0}
+.verse{font:400 17px/1.9 Amiri,serif;color:var(--muted);margin:10px auto 0;max-width:30em}
+.verse small{display:block;font-size:13px}
+.orn{width:180px;height:24px;margin:18px auto;display:block}
+.lead{margin:0;color:var(--muted);font-size:16px}
+.names{font:700 clamp(46px,13vw,68px)/1.15 "Aref Ruqaa",serif;color:var(--wine);margin:10px 0 4px;text-wrap:balance}
+.names .amp{display:block;font-size:.5em;color:var(--gold);line-height:1.3}
+.fam{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 0;font-size:14px;color:var(--muted)}
+.fam b{display:block;color:var(--ink);font-size:16px}
+.when{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;margin:24px 0 6px;border-block:1px solid var(--gold);padding:12px 0}
+.when .day{font-size:16px}
+.when .num{font:700 50px/1 Amiri,serif;color:var(--wine);padding:0 18px;border-inline:1px solid var(--gold)}
+.time{margin:8px 0 0;font-size:17px;white-space:nowrap}
+.venue{margin:4px 0 0;font-weight:700;font-size:18px;color:var(--wine2)}
+.cd{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:22px 0 4px;direction:rtl}
+.cd div{background:var(--wine);color:var(--gold2);border-radius:12px;padding:10px 0}
+.cd b{display:block;font:700 26px/1.1 Tajawal,sans-serif;color:var(--ivory)}
+.cd span{font-size:13px}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--gold);background:transparent;color:var(--wine);text-decoration:none;font-weight:700;cursor:pointer}
+.btn.solid{background:var(--wine);color:var(--gold2);border-color:var(--wine)}
+.btn svg{width:20px;height:20px;flex:none}
+.panel{margin-top:18px;background:rgba(251,246,236,.06);border:1px solid rgba(217,180,106,.35);border-radius:18px;padding:22px 20px}
+.panel h2{font:700 24px/1.2 "Aref Ruqaa",serif;color:var(--gold2);margin:0 0 6px}
+.panel p{margin:0 0 14px;color:#e9d9c9;font-size:15px}
+label{display:block;font-size:14px;color:var(--gold2);margin:12px 0 6px}
+input,textarea{width:100%;font-size:16px;padding:12px 14px;border-radius:10px;border:1px solid rgba(217,180,106,.5);background:rgba(0,0,0,.25);color:var(--ivory)}
+textarea{min-height:96px;resize:vertical}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg button{flex:1;min-height:44px;border-radius:10px;border:1px solid rgba(217,180,106,.5);background:transparent;color:var(--ivory);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--gold);color:var(--wine);font-weight:700}
+.stepper{display:flex;align-items:center;gap:12px}
+.stepper button{width:44px;height:44px;border-radius:10px;border:1px solid var(--gold);background:transparent;color:var(--gold2);font-size:22px;cursor:pointer}
+.stepper output{font:700 22px Tajawal;min-width:2ch;text-align:center}
+.panel .btn{margin-top:16px;width:100%;color:var(--wine);background:var(--gold);border-color:var(--gold)}
+.panel .btn[aria-disabled=true]{opacity:.45;pointer-events:none}
+.note{font-size:13px;color:#cdb8a8;margin-top:8px}
+.music{position:fixed;bottom:16px;left:16px;z-index:10;width:48px;height:48px;border-radius:50%;border:1px solid var(--gold);background:rgba(61,11,25,.85);color:var(--gold2);cursor:pointer;display:none;place-items:center}
+.music.on{display:grid}
+.music svg{width:22px;height:22px}
+footer{text-align:center;padding:26px 16px 70px;font-size:13px;color:#cdb8a8}
+footer a{color:var(--gold2)}
+main{opacity:0;transform:translateY(24px);transition:opacity 1.2s .9s,transform 1.2s .9s}
+body.in main{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.door,main,.seal{transition:none}.tap{animation:none}}
+@media(max-width:380px){.acts{grid-template-columns:1fr}.when .num{font-size:40px;padding:0 12px}}
+</style>
+</head>
+<body>
+<div class="gate" id="gate" role="button" tabindex="0" aria-label="افتح الدعوة">
+  <div class="door r"><svg aria-hidden="true"><use href="#lattice-fill"/></svg><div class="frame"></div><div class="knob"></div></div>
+  <div class="door l"><svg aria-hidden="true"><use href="#lattice-fill"/></svg><div class="frame"></div><div class="knob"></div></div>
+  <div class="seal"><div class="wax" id="initials">ي م</div><div class="tap">اضغط لفتح الدعوة</div></div>
+</div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <pattern id="star" width="60" height="60" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#d9b46a" stroke-opacity=".35" stroke-width="1">
+        <rect x="15" y="15" width="30" height="30"/>
+        <rect x="15" y="15" width="30" height="30" transform="rotate(45 30 30)"/>
+        <circle cx="30" cy="30" r="5"/>
+        <path d="M0 0L15 15M60 0L45 15M0 60L15 45M60 60L45 45"/>
+      </g>
+    </pattern>
+    <symbol id="lattice-fill"><rect width="100%" height="100%" fill="url(#star)"/></symbol>
+  </defs>
+</svg>
+<canvas id="petals"></canvas>
+<main>
+  <article class="card">
+    <p class="bism">بسم الله الرحمن الرحيم</p>
+    <p class="verse">﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ﴾<small>سورة الروم — ٢١</small></p>
+    <svg class="orn" viewBox="0 0 180 24" aria-hidden="true"><path d="M0 12H70M110 12H180" stroke="#d9b46a"/><path d="M90 2l8 10-8 10-8-10z" fill="#d9b46a"/><circle cx="74" cy="12" r="2.5" fill="#d9b46a"/><circle cx="106" cy="12" r="2.5" fill="#d9b46a"/></svg>
+    <p class="lead">يتشرّف</p>
+    <div class="fam"><div><b id="famG"></b>أسرة العريس</div><div><b id="famB"></b>أسرة العروس</div></div>
+    <p class="lead" style="margin-top:14px">بدعوتكم لحضور حفل زفاف نجليهما</p>
+    <h1 class="names"><span id="groom"></span><span class="amp">&amp;</span><span id="bride"></span></h1>
+    <div class="when"><div class="day" id="wday"></div><div class="num" id="dnum"></div><div class="day" id="mon"></div></div>
+    <p class="time" id="time"></p>
+    <p class="venue" id="venue"></p>
+    <div class="cd" aria-live="polite"><div><b id="cdD">0</b><span>يوم</span></div><div><b id="cdH">0</b><span>ساعة</span></div><div><b id="cdM">0</b><span>دقيقة</span></div><div><b id="cdS">0</b><span>ثانية</span></div></div>
+    <div class="acts">
+      <a class="btn solid" id="mapBtn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.5 7-12a7 7 0 1 0-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>موقع القاعة</a>
+      <a class="btn" id="calBtn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>أضف للتقويم</a>
+    </div>
+    <p class="lead" style="margin-top:20px;font-size:15px">بحضوركم تكتمل فرحتنا</p>
+  </article>
+  <section class="panel" aria-labelledby="rsvpT">
+    <h2 id="rsvpT">تأكيد الحضور</h2>
+    <p>عرّفونا لو هتشرفونا، عشان نجهّزلكم مكانكم.</p>
+    <label for="gName">الاسم</label>
+    <input id="gName" autocomplete="name" placeholder="اكتب اسمك">
+    <label>الرد</label>
+    <div class="seg" id="ans">
+      <button type="button" aria-pressed="true" data-v="yes">إن شاء الله حاضر</button>
+      <button type="button" aria-pressed="false" data-v="no">معتذر</button>
+    </div>
+    <div id="cntWrap">
+      <label>عدد الأفراد</label>
+      <div class="stepper"><button type="button" id="minus" aria-label="أقل">−</button><output id="cnt">1</output><button type="button" id="plus" aria-label="أكثر">+</button></div>
+    </div>
+    <a class="btn" id="rsvpBtn" target="_blank" rel="noopener" aria-disabled="true">إرسال التأكيد على واتساب</a>
+    <p class="note">الرد بيتبعت رسالة واتساب للعروسين مباشرة.</p>
+  </section>
+  <section class="panel" aria-labelledby="wishT">
+    <h2 id="wishT">دفتر التهاني</h2>
+    <p>اكتبوا للعروسين كلمة حلوة تفضل معاهم.</p>
+    <label for="wName">اسمك</label>
+    <input id="wName" placeholder="اسمك">
+    <label for="wMsg">تهنئتك</label>
+    <textarea id="wMsg" placeholder="ألف مبروك… ربنا يتمم بخير"></textarea>
+    <a class="btn" id="wishBtn" target="_blank" rel="noopener" aria-disabled="true">إرسال التهنئة</a>
+  </section>
+</main>
+<button class="music" id="music" aria-label="إيقاف الموسيقى" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></button>
+<footer>دعوة من تصميم <b>Golden Momento</b> — لدعوتك تواصل معنا: <a href="https://wa.me/201227388548" target="_blank" rel="noopener">01227388548</a></footer>
+<script>
+{
+const C={
+  groom:"يوسف",bride:"مريم",
+  famG:"أ. محمود عبد الرحمن",famB:"أ. خالد السيد",
+  date:[2027,1,14,20,0],
+  venue:"قاعة اللؤلؤة — مصر الجديدة، القاهرة",
+  mapQuery:"Heliopolis Cairo wedding hall",
+  whatsapp:"201227388548"
+};
+const $=id=>document.getElementById(id);
+const D=new Date(C.date[0],C.date[1]-1,C.date[2],C.date[3],C.date[4]);
+const days=["الأحد","الاثنين","الثلاثاء","الأربعاء","الخميس","الجمعة","السبت"];
+const months=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
+const ar=n=>String(n).replace(/\d/g,d=>"٠١٢٣٤٥٦٧٨٩"[d]);
+$("groom").textContent=C.groom;$("bride").textContent=C.bride;
+$("famG").textContent=C.famG;$("famB").textContent=C.famB;
+$("initials").textContent=C.groom[0]+" "+C.bride[0];
+$("wday").textContent=days[D.getDay()];
+$("dnum").textContent=ar(D.getDate());
+$("mon").textContent=months[D.getMonth()]+" "+ar(D.getFullYear());
+const h=D.getHours(),h12=h%12||12;
+$("time").textContent="الساعة "+ar(h12)+(D.getMinutes()?":"+ar(String(D.getMinutes()).padStart(2,"0")):"")+(h>=12?" مساءً":" صباحًا");
+$("venue").textContent=C.venue;
+$("mapBtn").href="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(C.mapQuery);
+const p=n=>String(n).padStart(2,"0");
+const fmt=d=>d.getFullYear()+p(d.getMonth()+1)+p(d.getDate())+"T"+p(d.getHours())+p(d.getMinutes())+"00";
+const end=new Date(D.getTime()+4*3600e3);
+$("calBtn").href="https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent("زفاف "+C.groom+" و"+C.bride)+"&dates="+fmt(D)+"/"+fmt(end)+"&location="+encodeURIComponent(C.venue);
+function tick(){
+  let s=Math.max(0,Math.floor((D-new Date())/1000));
+  $("cdD").textContent=ar(Math.floor(s/86400));s%=86400;
+  $("cdH").textContent=ar(Math.floor(s/3600));s%=3600;
+  $("cdM").textContent=ar(Math.floor(s/60));
+  $("cdS").textContent=ar(s%60);
+}
+tick();setInterval(tick,1000);
+let ans="yes",cnt=1;
+const wa=t=>"https://wa.me/"+C.whatsapp+"?text="+encodeURIComponent(t);
+function rsvp(){
+  const n=$("gName").value.trim(),b=$("rsvpBtn");
+  $("cntWrap").style.display=ans==="yes"?"":"none";
+  $("cnt").textContent=ar(cnt);
+  b.setAttribute("aria-disabled",n?"false":"true");
+  b.href=n?wa(ans==="yes"?"تأكيد حضور زفاف "+C.groom+" و"+C.bride+"\nالاسم: "+n+"\nالعدد: "+cnt:"اعتذار عن حضور زفاف "+C.groom+" و"+C.bride+"\nالاسم: "+n+"\nألف مبروك ❤"):"#";
+}
+$("ans").addEventListener("click",e=>{const t=e.target.closest("button");if(!t)return;ans=t.dataset.v;for(const x of $("ans").children)x.setAttribute("aria-pressed",x===t);rsvp()});
+$("plus").onclick=()=>{cnt=Math.min(10,cnt+1);rsvp()};
+$("minus").onclick=()=>{cnt=Math.max(1,cnt-1);rsvp()};
+$("gName").addEventListener("input",rsvp);rsvp();
+function wish(){
+  const n=$("wName").value.trim(),m=$("wMsg").value.trim(),b=$("wishBtn");
+  b.setAttribute("aria-disabled",n&&m?"false":"true");
+  b.href=n&&m?wa("تهنئة لـ "+C.groom+" و"+C.bride+" من "+n+":\n"+m):"#";
+}
+$("wName").addEventListener("input",wish);$("wMsg").addEventListener("input",wish);wish();
+let ac=null,master=null,timer=null,playing=false;
+const mel=[[69,0],[72,.5],[76,1],[74,1.5],[72,2],[76,2.5],[79,3],[77,3.75],[76,4],[74,4.5],[72,5],[71,5.5],[72,6],[69,7],
+           [65,8],[69,8.5],[72,9],[74,9.5],[76,10],[74,10.75],[72,11],[71,11.5],[69,12],[71,12.5],[72,13],[69,14]];
+const bass=[[45,0],[52,2],[41,4],[48,6],[41,8],[48,10],[40,12],[45,14]];
+function note(m,t,dur,vol){
+  const f=440*2**((m-69)/12),o=ac.createOscillator(),o2=ac.createOscillator(),g=ac.createGain();
+  o.type="sine";o2.type="triangle";o.frequency.value=f;o2.frequency.value=f*2;
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.01);g.gain.exponentialRampToValueAtTime(.0001,t+dur);
+  const g2=ac.createGain();g2.gain.value=.25;o2.connect(g2).connect(g);o.connect(g).connect(master);
+  o.start(t);o2.start(t);o.stop(t+dur+.05);o2.stop(t+dur+.05);
+}
+function bar(t0){const b=.42;for(const[m,x]of mel)note(m,t0+x*b,1.6,.18);for(const[m,x]of bass)note(m,t0+x*b,2.4,.12);return 16*b}
+function startMusic(){
+  try{
+    ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+    if(!master){master=ac.createGain();master.gain.value=.6;const d=ac.createDelay();d.delayTime.value=.32;const fb=ac.createGain();fb.gain.value=.28;master.connect(ac.destination);master.connect(d);d.connect(fb).connect(d);d.connect(ac.destination)}
+    ac.resume();playing=true;let next=ac.currentTime+.1;
+    const loop=()=>{if(!playing)return;while(next<ac.currentTime+1)next+=bar(next);timer=setTimeout(loop,400)};loop();
+    $("music").classList.add("on");
+  }catch(e){}
+}
+function stopMusic(){playing=false;clearTimeout(timer);if(ac)ac.suspend()}
+$("music").addEventListener("click",()=>{
+  const on=$("music").getAttribute("aria-pressed")==="true";
+  if(on){stopMusic()}else{startMusic()}
+  $("music").setAttribute("aria-pressed",!on);$("music").setAttribute("aria-label",on?"تشغيل الموسيقى":"إيقاف الموسيقى");
+  $("music").style.opacity=on?.55:1;
+});
+const cv=$("petals"),cx=cv.getContext("2d");let P=[],raf=0;
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+function size(){cv.width=innerWidth*devicePixelRatio;cv.height=innerHeight*devicePixelRatio}
+addEventListener("resize",size);size();
+function petals(){
+  if(reduce)return;
+  P=Array.from({length:42},()=>({x:Math.random()*cv.width,y:-Math.random()*cv.height,r:(5+Math.random()*7)*devicePixelRatio,v:(0.6+Math.random()*1.2)*devicePixelRatio,a:Math.random()*6,s:Math.random()*.04+.01,c:Math.random()<.5?"#e9a8b6":"#f3dca4"}));
+  const t0=performance.now();
+  const step=now=>{
+    cx.clearRect(0,0,cv.width,cv.height);
+    for(const q of P){q.y+=q.v;q.a+=q.s;q.x+=Math.sin(q.a)*.8;cx.save();cx.translate(q.x,q.y);cx.rotate(q.a);cx.fillStyle=q.c;cx.globalAlpha=.85;cx.beginPath();cx.ellipse(0,0,q.r,q.r*.55,0,0,7);cx.fill();cx.restore()}
+    if(now-t0<9000)raf=requestAnimationFrame(step);else cx.clearRect(0,0,cv.width,cv.height);
+  };raf=requestAnimationFrame(step);
+}
+function open(){
+  const g=$("gate");if(g.classList.contains("open"))return;
+  g.classList.add("open");document.body.classList.add("in");
+  startMusic();petals();
+  setTimeout(()=>g.classList.add("gone"),reduce?50:2300);
+}
+$("gate").addEventListener("click",open);
+$("gate").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open()}});
+}
+</script>
+</body>
+</html>
